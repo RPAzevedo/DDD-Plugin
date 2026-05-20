@@ -1,0 +1,13 @@
+{
+  "name": "rafael-ddd",
+  "owner": {
+    "name": "Rafael Azevedo"
+  },
+  "plugins": [
+    {
+      "name": "ddd",
+      "source": "./",
+      "description": "Domain-driven design commands: analyze codebases and recommend applications of DDD tactical patterns, supple design, and hexagonal (ports-and-adapters) architecture."
+    }
+  ]
+}

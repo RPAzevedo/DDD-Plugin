@@ -1,0 +1,8 @@
+{
+  "name": "ddd",
+  "description": "Domain-driven design commands: analyze codebases and recommend applications of DDD tactical patterns, supple design, and hexagonal (ports-and-adapters) architecture.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Rafael Azevedo"
+  }
+}
